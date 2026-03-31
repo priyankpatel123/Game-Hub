@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Hub</title>
+    <link rel="stylesheet" href="style.css"> <!-- Othello CSS -->
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            background: linear-gradient(to right, #30bb6a, #18cedf);
+            color: #10020d;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: rgba(232, 180, 186, 0.763);
+            border-radius: 15px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        .game-button {
+            padding: 15px 25px;
+            margin: 10px;
+            cursor: pointer;
+            border: none;
+            background: #090707b7;
+            color: white;
+            border-radius: 10px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+        .game-button:hover {
+            background: #0a0004;
+            transform: scale(1.1);
+        }
+        .game-container {
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.2);
+            min-height: 200px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Welcome to Othello(Reversi) Game 🎮</h1>
+        <button class="game-button" onclick="loadGame('reversi')">⚫ Reversi (Othello)</button>
+        <div id="game-container" class="game-container">Select to start the game</div>
+    </div>
+    <script>
+        function loadGame(game) {
+            let content = '';
+            switch (game) {
+                case 'reversi':
+                    content = `<h2>⚫ Reversi (Othello)</h2>
+                               <div id="game-board"></div>`;
+                    setTimeout(() => renderBoard(), 100); // Initialize the Othello board
+                    break;
+                default:
+                    content = 'Select a game to play';
+            }
+
+            document.getElementById('game-container').innerHTML = content;
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

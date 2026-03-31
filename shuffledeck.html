@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" href="styledeck.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Memory Card Game</h1>
+        
+        <div class="stats">
+            <div class="stat">Turns: <span id="turns">0</span></div>
+            <div class="stat">Pairs: <span id="pairs">0</span>/5</div>
+        </div>
+        
+        <div class="board" id="board">
+            <!-- Cards will be generated here by JavaScript -->
+        </div>
+        
+        <div class="message" id="message"></div>
+        
+        <button id="restart">Restart Game</button>
+    </div>
+
+    <script src="scriptdeck.js"></script>
+</body>
+</html>

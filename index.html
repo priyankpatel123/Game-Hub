@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Hub</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            background: linear-gradient(to right, #dae2e9, #020d0e);
+            color: #10020d;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: rgba(7, 8, 16, 0.1);
+            border-radius: 15px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        .game-button {
+            padding: 15px 25px;
+            margin: 10px;
+            cursor: pointer;
+            border: none;
+            background: #090707b7;
+            color: white;
+            border-radius: 10px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+        .game-button:hover {
+            background: #0a0004;
+            transform: scale(1.1);
+        }
+        .game-container {
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.2);
+            min-height: 200px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Welcome to Game Hub 🎮</h1>
+        <button class="game-button" onclick="window.location.href='reversi.html'">⚫ Reversi (Othello)</button>
+        <button class="game-button" onclick="window.location.href='tictactoe.html'">🎴 Tic-Tac-Tic</button> <!-- New Button -->
+        <button class="game-button" onclick="window.location.href='shuffledeck.html'">🎉 Memory Card Game.</button> <!-- New Button -->
+
+        <div id="game-container" class="game-container">Select a game to play</div>
+    </div>
+</body>
+</html>
